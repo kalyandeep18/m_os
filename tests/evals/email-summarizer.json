@@ -1,0 +1,35 @@
+{
+  "skill_name": "email-summarizer",
+  "evals": [
+    {
+      "id": 1,
+      "name": "urgent-payment-request",
+      "prompt": "Summarize these emails:\n\n1. Subject: URGENT - Wire transfer needed today\n   Body: Hi, We need to complete the wire transfer for the equipment purchase by EOD today or we lose the discount. Amount is $15,000. Please approve ASAP. -John",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "mixed-inbox-sample",
+      "prompt": "Here are my emails, can you give me a quick summary?\n\nSubject: Payment reminder - Invoice #2847\nBody: Dear Customer, Your payment of $499 for Invoice #2847 is due on March 15th. Please remit payment at your earliest convenience.\n\nSubject: Weekly Tech Newsletter\nBody: This week in tech: AI breakthroughs, startup funding rounds, and the future of remote work. Read more inside...\n\nSubject: Team lunch Friday\nBody: Hey team, Just a reminder that we have our monthly team lunch this Friday at 12pm. RSVP by Wednesday.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "customer-complaint-urgent",
+      "prompt": "I need to prioritize these:\n\nSubject: CRITICAL - App crash on checkout\nBody: Our biggest customer (Acme Corp, $50k ARR) is experiencing crashes every time they try to checkout. This is blocking their entire operation. They need a fix within 24 hours or they will churn. -Support Team",
+      "files": []
+    },
+    {
+      "id": 4,
+      "name": "information-only-update",
+      "prompt": "Summarize: Subject: March Board Meeting Notes\nBody: Attached are the notes from yesterday's board meeting. Key topics discussed: Q1 results, hiring plan, runway extension. No action items for you at this time.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "name": "networking-request-no-urgency",
+      "prompt": "What should I focus on?\n\nSubject: Coffee chat?\nBody: Hi, I'm a founder in the space and would love to buy you coffee and pick your brain sometime. No rush - let me know if you're interested. Best, Sarah",
+      "files": []
+    }
+  ]
+}
